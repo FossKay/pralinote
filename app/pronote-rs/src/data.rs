@@ -426,8 +426,9 @@ pub struct Permissions {
     pub circumstance_size: u32,
     #[serde(rename = "tailleCommentaire")]
     pub note_size: u32,
-    #[serde(rename = "consulterDonneesAdministrativesAutresEleves")]
-    pub view_others_administrative_data: bool, // true???
+    // seems to have been removed in PRONOTE 2026.2.9
+    //#[serde(rename = "consulterDonneesAdministrativesAutresEleves")]
+    //pub view_others_administrative_data: bool, // true???
     #[serde(rename = "compte")]
     pub account: AccountPermissions,
     #[serde(rename = "autoriserImpressionBulletinReleveBrevet", default)]
