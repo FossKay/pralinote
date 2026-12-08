@@ -109,7 +109,7 @@ impl Person {
 
 #[derive(Debug, Clone, Deserialize, Record)]
 pub struct Attachment {
-    #[serde(rename = "L")]
+    #[serde(rename = "L", default)]
     pub file: String,
     #[serde(rename = "N")]
     pub id: String,
